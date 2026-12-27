@@ -1,3 +1,9 @@
+# XARION / event-generator
+
+A maintained copy in the XARION project collection. The existing contributor history and license notices are preserved. Changes made in this copy will be documented here when verified.
+
+---
+
 
 # event-generator
 [![Falco Ecosystem Repository](https://github.com/falcosecurity/evolution/blob/main/repos/badges/falco-ecosystem-blue.svg)](https://github.com/falcosecurity/evolution/blob/main/REPOSITORIES.md#ecosystem-scope) [![Incubating](https://img.shields.io/badge/status-incubating-orange?style=for-the-badge)](https://github.com/falcosecurity/evolution/blob/main/REPOSITORIES.md#incubating)
